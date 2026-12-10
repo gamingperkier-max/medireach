@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MediReach · Mental Health Assessment &amp; Referral Station</title>
+  <meta name="description" content="MediReach offers students aged 14 and above an initial mental health assessment and guided referrals to qualified mental health professionals. Based at WMSU, Zamboanga City.">
+  <meta name="theme-color" content="#252525">
+  <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></symbol>
+  <symbol id="i-calendar-heart" viewBox="0 0 24 24"><path d="M12.127 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.125" /> <path d="M14.62 17.8A2.25 2.25 0 1 1 18 14.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z" /> <path d="M16 2v3" /> <path d="M3 9h18" /> <path d="M8 2v3" /></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+  <symbol id="i-clipboard-list" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /> <path d="M12 11h4" /> <path d="M12 16h4" /> <path d="M8 11h.01" /> <path d="M8 16h.01" /></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /> <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 16v-4" /> <path d="M12 8h.01" /></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /> <path d="M7 11V7a5 5 0 0 1 10 0v4" /></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></symbol>
+  <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></symbol>
+  <symbol id="i-messages-square" viewBox="0 0 24 24"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" /> <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" /></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" /> <circle cx="18" cy="19" r="3" /> <circle cx="6" cy="5" r="3" /></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /> <path d="M20.7 3.3 9.34 14.66" /></symbol>
+  <symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol>
+  <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /> <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /> <path d="M5 21h14" /></symbol>
+  <symbol id="i-sunrise" viewBox="0 0 24 24"><path d="M12 3v6" /> <path d="M16 17a4 4 0 0 0-8 0" /> <path d="m19.07 9.93-1.41 1.41" /> <path d="M2 17h2" /> <path d="M20 17h2" /> <path d="M22 21H2" /> <path d="m4.93 9.93 1.41 1.41" /> <path d="m9 6 3-3 3 3" /></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" /> <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" /></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol>
+</svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="ring" x="-2%" y="-5%" width="104%" height="110%"><feMorphology in="SourceAlpha" operator="erode" radius="1.3" result="inner"/><feComposite in="SourceGraphic" in2="inner" operator="out"/></filter></svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<aside class="urgent" aria-label="Urgent help">
+  <div class="wrap">
+    <p><strong>In immediate danger?</strong> Call <a href="tel:911">911</a> or the NCMH Crisis Hotline <a href="tel:1553">1553</a> (landline) · <a href="tel:+639178998727">0917 899 8727</a> · <a href="tel:+639190571553">0919 057 1553</a></p>
+  </div>
+</aside>
+
+<header class="header" id="top">
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="wrap header-row">
+    <a class="logo" href="#top" aria-label="MediReach home">
+      <img class="logo-mark" src="assets/logo-mark.svg" alt="" width="46" height="46">
+      <img class="logo-word" src="assets/wordmark-light.svg" alt="" width="133" height="21">
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg class="icon open-icon" aria-hidden="true"><use href="#i-menu"/></svg>
+      <svg class="icon close-icon" aria-hidden="true"><use href="#i-x"/></svg>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <div class="nav-links">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#schools">For schools</a></li>
+        <li><a href="#partners">Partners</a></li>
+        <li><a href="#referrals">Referrals</a></li>
+        <li><a href="#faq">FAQs</a></li>
+      </ul>
+      <span class="nav-ind" aria-hidden="true"></span>
+      </div>
+      <a class="btn btn-primary btn-sm" href="#contact">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero on-dark" id="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="glow glow-a" data-parallax="-0.08"></span>
+      <span class="vline vline-l"></span><span class="vline vline-r"></span>
+    </div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Mental Health Assessment &amp; Referral Station</p>
+        <h1>
+          <span class="line outline">You don’t have</span>
+          <span class="line outline">to carry it</span>
+          <span class="line solid">all alone.</span>
+        </h1>
+        <p class="lead">MediReach gives students aged 14 and above an accessible first step: an initial mental health assessment, and a guided connection to qualified professionals when more support is needed.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#services">Explore services <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          <a class="btn btn-glass" href="#contact">Contact us <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="frame">
+          <div class="frame-inner">
+            <span class="tag tag-l">Step 01 · Check in</span>
+            <span class="tag tag-r">Ages 14+</span>
+            <div class="scene scene-hero" data-scene="heart" role="img" aria-label="Illustration: a glossy red heart circled by gentle orbiting rings">
+              <canvas aria-hidden="true"></canvas>
+              <img class="fallback" src="assets/fallback-heart.svg" alt="" width="400" height="400">
+            </div>
+          </div>
+        </div>
+        <p class="caption">A private, no-pressure first step</p>
+        <div class="float-chip fc-1"><span class="gem gem-sm"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></span><div><strong>No judgment</strong><small>Go at your own pace</small></div></div>
+        <div class="float-chip fc-2"><span class="gem gem-sm"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg></span><div><strong>Not a diagnosis</strong><small>A first check-in only</small></div></div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <ul class="strip glass reveal">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span><strong>Students 14+</strong>Open to every student</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span><strong>No judgment</strong>Go at your own pace</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg><span><strong>Nearby care</strong>Hospitals and clinics</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-sunrise"/></svg><span><strong>Early support</strong>Before it feels heavy</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section light" id="about">
+    <div class="wrap about-grid">
+      <div class="about-visual reveal">
+        <div class="stage" data-parallax="0.03">
+          <div class="scene scene-about" data-scene="shield" role="img" aria-label="Illustration: a white shield with a red heart floating above a glowing pedestal">
+            <canvas aria-hidden="true"></canvas>
+            <img class="fallback" src="assets/fallback-shield.svg" alt="" width="400" height="400">
+          </div>
+        </div>
+      </div>
+
+      <div class="about-copy">
+        <div class="section-head reveal">
+          <p class="eyebrow">About MediReach</p>
+          <h2>A first step between “I’m not okay” and <span class="o">professional care</span></h2>
+          <p>Many students aren’t sure their struggles are “serious enough” to ask for help. MediReach makes starting simple: take an initial assessment, talk it through, and find the right next step.</p>
+        </div>
+
+        <div class="note-pair">
+          <article class="note-card reveal">
+            <h3><span class="gem gem-xs"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span> What we do</h3>
+            <ul>
+              <li>Initial assessments for students 14+</li>
+              <li>Mental health resources and student support</li>
+              <li>Guided referrals to qualified professionals</li>
+            </ul>
+          </article>
+          <article class="note-card note-quiet reveal">
+            <h3><span class="gem gem-xs gem-dark"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg></span> What we are not</h3>
+            <ul>
+              <li>Not a medical diagnosis</li>
+              <li>Not therapy or treatment</li>
+              <li>Not an emergency service</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section soft" id="services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Our services</p>
+        <h2>Four ways we <span class="o">support</span> students</h2>
+        <p>Start wherever you feel comfortable. MediReach does not diagnose; only a qualified professional can.</p>
+      </div>
+      <div class="cards cards-4">
+        <article class="card service reveal">
+          <span class="idx" aria-hidden="true">01</span>
+          <span class="gem"><svg class="icon" aria-hidden="true"><use href="#i-clipboard-list"/></svg></span>
+          <h3>Mental Health Assessment</h3>
+          <p>An initial screening to understand how you’re doing and what support may help.</p>
+          <div class="more" id="svc-1"><div class="more-inner"><ul>
+            <li>Age-appropriate questions about mood, stress and daily life</li>
+            <li>A guided conversation about your answers</li>
+            <li>Suggested next steps, never a diagnosis</li>
+          </ul></div></div>
+          <button class="more-btn" type="button" aria-expanded="false" aria-controls="svc-1"><span>Learn more</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+        </article>
+        <article class="card service reveal">
+          <span class="idx" aria-hidden="true">02</span>
+          <span class="gem"><svg class="icon" aria-hidden="true"><use href="#i-sprout"/></svg></span>
+          <h3>Mental Health Resources</h3>
+          <p>Student-friendly guidance on stress, emotions and healthy coping.</p>
+          <div class="more" id="svc-2"><div class="more-inner"><ul>
+            <li>Practical information you can use on your own</li>
+            <li>Guidance on when and how to ask for help</li>
+            <li>Contacts for urgent support</li>
+          </ul></div></div>
+          <button class="more-btn" type="button" aria-expanded="false" aria-controls="svc-2"><span>Learn more</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+        </article>
+        <article class="card service reveal">
+          <span class="idx" aria-hidden="true">03</span>
+          <span class="gem"><svg class="icon" aria-hidden="true"><use href="#i-messages-square"/></svg></span>
+          <h3>Student Support</h3>
+          <p>A judgment-free space to talk and plan your next step.</p>
+          <div class="more" id="svc-3"><div class="more-inner"><ul>
+            <li>Someone to listen, at your pace</li>
+            <li>Help preparing to talk to a parent, guardian or school counselor</li>
+            <li>Help deciding what to do next</li>
+          </ul></div></div>
+          <button class="more-btn" type="button" aria-expanded="false" aria-controls="svc-3"><span>Learn more</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+        </article>
+        <article class="card service reveal">
+          <span class="idx" aria-hidden="true">04</span>
+          <span class="gem"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span>
+          <h3>Professional Referrals</h3>
+          <p>A guided connection to qualified mental health professionals nearby.</p>
+          <div class="more" id="svc-4"><div class="more-inner"><ul>
+            <li>Referrals depend on your needs and local availability</li>
+            <li>A parent or guardian is normally involved if you’re under 18</li>
+          </ul>
+          <a class="text-link" href="#referrals">Referral information <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div></div>
+          <button class="more-btn" type="button" aria-expanded="false" aria-controls="svc-4"><span>Learn more</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+        </article>
+      </div>
+
+      <!-- INTERACTIVE GUIDE -->
+      <div class="guide reveal" id="guide">
+        <div class="guide-intro">
+          <p class="eyebrow">30-second guide</p>
+          <h3>Not sure where to start?</h3>
+          <p>Answer up to three questions for a suggested next step. This is <strong>not an assessment or a diagnosis</strong>, and your answers are never saved or sent.</p>
+        </div>
+        <div class="guide-box">
+          <noscript><p>The guide needs JavaScript. You can still <a href="#contact">contact us</a>. In immediate danger, call 911 or 1553.</p></noscript>
+          <div id="guide-app" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section dark" id="how">
+    <div class="ambient" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">How it works</p>
+        <h2>Four simple <span class="o">steps</span></h2>
+        <p>Pause, ask questions or change your mind at any point.</p>
+      </div>
+      <div class="journey">
+        <svg class="curve" viewBox="0 0 1000 220" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="curve-grad" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#d94a52" stop-opacity="0"/>
+              <stop offset=".15" stop-color="#d94a52"/>
+              <stop offset=".85" stop-color="#a9212c"/>
+              <stop offset="1" stop-color="#a9212c" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <path class="curve-line" pathLength="1" d="M0,165 L125,165 C250,165 250,55 375,55 C500,55 500,165 625,165 C750,165 750,55 875,55 L1000,55"/>
+        </svg>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="marker">1</span>
+            <span class="gem"><svg class="icon" aria-hidden="true"><use href="#i-calendar-heart"/></svg></span>
+            <h3>Reach out</h3>
+            <p>Send us a message, or ask a trusted adult to help you.</p>
+          </li>
+          <li class="step reveal">
+            <span class="marker">2</span>
+            <span class="gem"><svg class="icon" aria-hidden="true"><use href="#i-clipboard-list"/></svg></span>
+            <h3>Check in</h3>
+            <p>We explain consent, then you answer a few questions about how things have been.</p>
+          </li>
+          <li class="step reveal">
+            <span class="marker">3</span>
+            <span class="gem"><svg class="icon" aria-hidden="true"><use href="#i-messages-square"/></svg></span>
+            <h3>Talk it through</h3>
+            <p>A MediReach team member goes over your answers with you and discusses options.</p>
+          </li>
+          <li class="step reveal">
+            <span class="marker">4</span>
+            <span class="gem"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span>
+            <h3>Get connected</h3>
+            <p>If more support would help, we guide you toward a qualified professional.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDENTS -->
+  <section class="section light" id="students" data-nav="#services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Benefits for students</p>
+        <h2>Support designed <span class="o">around</span> students</h2>
+        <p>Asking for help should feel ordinary.</p>
+      </div>
+      <div class="cards cards-5">
+        <article class="card reveal"><span class="gem"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg></span><h3>Accessible</h3><p>Start with a simple message and get pointed to care nearby.</p></article>
+        <article class="card reveal"><span class="gem"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg></span><h3>Affordable</h3><p>Eligible students at partner schools get free access through their school.</p></article>
+        <article class="card reveal"><span class="gem"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg></span><h3>Private</h3><p>Built around confidentiality and consent.</p></article>
+        <article class="card reveal"><span class="gem"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span><h3>Less stigma</h3><p>Checking in is treated as everyday self-care, with no labels.</p></article>
+        <article class="card reveal"><span class="gem"><svg class="icon" aria-hidden="true"><use href="#i-sunrise"/></svg></span><h3>Early support</h3><p>Reach out while things are still manageable.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTITUTIONS, PARTNERS, REFERRALS (interactive panels) -->
+  <section class="section burgundy" id="learn">
+    <div class="ambient ambient-right" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">Learn more</p>
+        <h2>Schools, partners and <span class="o">referrals</span></h2>
+        <p>Select a topic to see the details.</p>
+      </div>
+
+      <div class="topics">
+
+        <!-- Schools -->
+        <div class="topic" data-topic="schools">
+          <article class="topic-card reveal" id="schools">
+            <svg class="ill" viewBox="0 0 240 150" aria-hidden="true">
+              <ellipse cx="120" cy="138" rx="94" ry="8" fill="#000" opacity=".28"/>
+              <rect x="50" y="62" width="140" height="74" rx="7" fill="#fff"/>
+              <path d="M40 66 120 26l80 40Z" fill="#a9212c"/>
+              <path d="M40 66 120 26" stroke="#d94a52" stroke-width="3" stroke-linecap="round" fill="none"/>
+              <g class="bob"><line x1="120" y1="26" x2="120" y2="6" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M121 7h22l-6 6 6 6h-22Z" fill="#d94a52"/></g>
+              <circle cx="120" cy="54" r="10" fill="#fff"/><path d="M120 59c-6-4-7-7-7-9a3.6 3.6 0 0 1 7-1 3.6 3.6 0 0 1 7 1c0 2-1 5-7 9Z" fill="#a9212c"/>
+              <rect x="103" y="98" width="34" height="38" rx="5" fill="#681b25"/><circle cx="130" cy="119" r="2" fill="#fff"/>
+              <rect x="63" y="80" width="26" height="22" rx="4" fill="#ededed"/><rect x="151" y="80" width="26" height="22" rx="4" fill="#ededed"/>
+              <rect x="63" y="108" width="26" height="22" rx="4" fill="#ededed"/><rect x="151" y="108" width="26" height="22" rx="4" fill="#ededed"/>
+            </svg>
+            <h3><button class="topic-btn" type="button" aria-expanded="false" aria-controls="panel-schools">For educational institutions</button></h3>
+            <p>Subscriptions, free student access and how to partner.</p>
+            <span class="cue" aria-hidden="true"><span>Learn more</span><svg class="icon"><use href="#i-chevron-down"/></svg></span>
+          </article>
+
+          <div class="topic-panel" id="panel-schools">
+            <div class="panel-inner"><div class="panel-body">
+              <div class="panel-head"><p class="eyebrow">For educational institutions</p><h3>Extra reach for your guidance team</h3></div>
+              <div class="info-grid">
+                <div class="info-block"><h4>What MediReach offers schools</h4><p>Initial mental health assessments, student support and professional referrals for students aged 14 and above.</p></div>
+                <div class="info-block"><h4>How the subscription works</h4><p>Schools subscribe to MediReach on behalf of their students. Terms are discussed directly with each institution.</p></div>
+                <div class="info-block"><h4>Free access for eligible students</h4><p>Eligible students use MediReach at no cost to them. Eligibility is agreed with each school.</p></div>
+                <div class="info-block"><h4>Works with your guidance team</h4><p>MediReach complements existing guidance and counseling services. It does not replace them, and gives counselors a clear route when a student needs more support.</p></div>
+              </div>
+              <h4 class="mini-title">Benefits for your institution</h4>
+              <ul class="chips">
+                <li><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg><span><strong>Accessibility</strong>A clear place to refer students</span></li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg><span><strong>Affordability</strong>Shared support, not a service built alone</span></li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-shield-check"/></svg><span><strong>Privacy</strong>Built around consent and confidentiality</span></li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span><strong>Reduced stigma</strong>Asking for help becomes normal</span></li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-sunrise"/></svg><span><strong>Early support</strong>Concerns noticed and referred sooner</span></li>
+              </ul>
+              <div class="panel-foot">
+                <ol class="mini-steps"><li>Send an inquiry</li><li>We discuss your school’s needs</li><li>Agree on a plan together</li></ol>
+                <a class="btn btn-primary" href="#contact" data-topic-set="school">Inquire about school partnership <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+              </div>
+            </div></div>
+          </div>
+        </div>
+
+        <!-- Partners -->
+        <div class="topic" data-topic="partners">
+          <article class="topic-card reveal" id="partners">
+            <svg class="ill" viewBox="0 0 240 150" aria-hidden="true">
+              <ellipse cx="120" cy="138" rx="94" ry="8" fill="#000" opacity=".28"/>
+              <path d="M62 78 120 56 178 78" fill="none" stroke="#f2858b" stroke-width="3" stroke-dasharray="5 7" stroke-linecap="round"/>
+              <path d="M62 78 120 112 178 78" fill="none" stroke="#f2858b" stroke-width="3" stroke-dasharray="5 7" stroke-linecap="round"/>
+              <g class="bob"><circle cx="120" cy="84" r="30" fill="#a9212c"/><circle cx="120" cy="84" r="30" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+              <path d="M120 100c-12-8-14-14-14-18a7.200 7.200 0 0 1 14-2 7.200 7.200 0 0 1 14 2c0 4-2 10-14 18Z" fill="#fff"/></g>
+              <rect x="30" y="52" width="56" height="52" rx="14" fill="#fff"/><path d="M42 82 58 68l16 14v14H42Z" fill="#a9212c"/><rect x="52" y="86" width="12" height="10" rx="2" fill="#fff"/>
+              <rect x="154" y="52" width="56" height="52" rx="14" fill="#fff" fill-opacity=".92"/><rect x="164" y="64" width="36" height="28" rx="6" fill="none" stroke="#a9212c" stroke-width="4" stroke-dasharray="4 5"/>
+              <path d="M182 71v14M175 78h14" stroke="#a9212c" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+            <h3><button class="topic-btn" type="button" aria-expanded="false" aria-controls="panel-partners">Our partners &amp; collaborators</button></h3>
+            <p>Who we work with and how to collaborate.</p>
+            <span class="cue" aria-hidden="true"><span>Learn more</span><svg class="icon"><use href="#i-chevron-down"/></svg></span>
+          </article>
+
+          <div class="topic-panel" id="panel-partners">
+            <div class="panel-inner"><div class="panel-body">
+              <div class="panel-head"><p class="eyebrow">Our partners &amp; collaborators</p><h3>Growing support, together</h3></div>
+              <div class="info-grid">
+                <div class="info-block"><h4>Confirmed partners</h4><p class="empty">None yet. We’ll list institutions here once partnerships are confirmed.</p></div>
+                <div class="info-block"><h4>In discussion</h4><p>We’re in early conversations with Western Mindanao State University (WMSU) in Zamboanga City. <strong>This is not yet a confirmed partnership.</strong></p></div>
+                <div class="info-block"><h4>Collaboration opportunities</h4>
+                  <ul class="dots"><li>Schools and universities</li><li>Hospitals, clinics and mental health professionals</li><li>Organizations and investors who support student wellbeing</li></ul></div>
+                <div class="info-block"><h4>Partnership objectives</h4>
+                  <ul class="dots"><li>Make first support easier to reach</li><li>Build clear referral pathways to qualified professionals</li><li>Reduce the stigma around asking for help</li></ul></div>
+              </div>
+              <div class="callout">
+                <svg class="icon icon-lg" aria-hidden="true"><use href="#i-mail"/></svg>
+                <p><strong>How to collaborate</strong><br>Tell us who you are and how you’d like to work together. Email <a href="mailto:Medireachcomp@gmail.com">Medireachcomp@gmail.com</a> or use the contact form. Please don’t include any student information.</p>
+              </div>
+              <div class="panel-foot"><span></span>
+                <a class="btn btn-primary" href="#contact" data-topic-set="partner">Partner with us <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+              </div>
+            </div></div>
+          </div>
+        </div>
+
+        <!-- Referrals -->
+        <div class="topic" data-topic="referrals">
+          <article class="topic-card reveal" id="referrals">
+            <svg class="ill" viewBox="0 0 240 150" aria-hidden="true">
+              <ellipse cx="120" cy="138" rx="94" ry="8" fill="#000" opacity=".28"/>
+              <path d="M44 112C70 112 74 70 108 70S150 112 176 100" fill="none" stroke="#f2858b" stroke-width="3" stroke-dasharray="5 7" stroke-linecap="round"/>
+              <circle cx="40" cy="112" r="12" fill="#fff"/><circle cx="40" cy="108" r="4.500" fill="#a9212c"/><path d="M32 119a8 8 0 0 1 16 0" fill="#a9212c"/>
+              <rect x="164" y="62" width="52" height="74" rx="8" fill="#fff"/><rect x="164" y="62" width="52" height="16" rx="8" fill="#a9212c"/>
+              <rect x="176" y="90" width="12" height="12" rx="3" fill="#ededed"/><rect x="192" y="90" width="12" height="12" rx="3" fill="#ededed"/><rect x="183" y="112" width="14" height="24" rx="3" fill="#681b25"/>
+              <g class="bob"><path d="M190 8c-12 0-20 8-20 19 0 14 20 30 20 30s20-16 20-30c0-11-8-19-20-19Z" fill="#d94a52"/><circle cx="190" cy="27" r="8" fill="#fff"/><path d="M190 32c-5-3-6-6-6-8a3 3 0 0 1 6-1 3 3 0 0 1 6 1c0 2-1 5-6 8Z" fill="#a9212c"/></g>
+            </svg>
+            <h3><button class="topic-btn" type="button" aria-expanded="false" aria-controls="panel-referrals">Professional referrals</button></h3>
+            <p>How students are guided to qualified professionals.</p>
+            <span class="cue" aria-hidden="true"><span>Learn about referrals</span><svg class="icon"><use href="#i-chevron-down"/></svg></span>
+          </article>
+
+          <div class="topic-panel" id="panel-referrals">
+            <div class="panel-inner"><div class="panel-body">
+              <div class="panel-head"><p class="eyebrow">Professional referrals</p><h3>A warm handover, not just a phone number</h3></div>
+              <div class="info-grid">
+                <div class="info-block"><h4>What a referral is</h4><p>When an assessment suggests that more support would help, MediReach guides the student toward a qualified mental health professional.</p></div>
+                <div class="info-block"><h4>Types of professional support</h4><p>Depending on the student’s needs and what’s available locally, this may include psychologists, psychiatrists, counselors, and hospitals or clinics nearby.</p></div>
+              </div>
+              <h4 class="mini-title">How the process works</h4>
+              <ol class="flow">
+                <li><span class="marker">1</span><strong>Explain</strong><span>We share what we noticed and why a professional may help.</span></li>
+                <li><span class="marker">2</span><strong>Agree on consent</strong><span>You see what would be shared. If you’re under 18, a parent or guardian is normally involved.</span></li>
+                <li><span class="marker">3</span><strong>Find a provider</strong><span>We look for a suitable professional nearby.</span></li>
+                <li><span class="marker">4</span><strong>Make the connection</strong><span>We help you take the first step and share only what’s agreed.</span></li>
+              </ol>
+              <div class="callout callout-notice">
+                <svg class="icon icon-lg" aria-hidden="true"><use href="#i-info"/></svg>
+                <p><strong>Not a diagnosis.</strong> MediReach’s assessments are not medical diagnoses. Only a qualified professional can diagnose a condition, and referrals depend on appropriate professional pathways and provider availability. If safety is at risk, call <a href="tel:911">911</a> or <a href="tel:1553">1553</a>.</p>
+              </div>
+              <div class="panel-foot"><span></span>
+                <a class="btn btn-primary" href="#contact" data-topic-set="student">Ask about referrals <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+              </div>
+            </div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section light" id="team" data-nav="#about">
+    <div class="wrap team-grid">
+      <div class="section-head reveal">
+        <p class="eyebrow">Our team</p>
+        <h2>The people behind <span class="o">MediReach</span></h2>
+        <p>A student-focused team based at WMSU, Zamboanga City, Philippines.</p>
+      </div>
+      <div class="people">
+        <article class="person person-lead reveal"><span class="avatar" aria-hidden="true">TY</span><div><h3>Terrance Yenko</h3><p>Founder</p></div></article>
+        <article class="person reveal"><span class="avatar" aria-hidden="true">AU</span><div><h3>Abby Unga</h3><p>Team</p></div></article>
+        <article class="person reveal"><span class="avatar" aria-hidden="true">JF</span><div><h3>Jacky Fernandez</h3><p>Team</p></div></article>
+        <article class="person reveal"><span class="avatar" aria-hidden="true">PA</span><div><h3>Paula Andah</h3><p>Team</p></div></article>
+        <article class="person reveal"><span class="avatar" aria-hidden="true">RA</span><div><h3>Romeo Astillero</h3><p>Team</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVACY -->
+  <section class="section soft privacy-section" id="privacy" data-nav="#faq">
+    <div class="wrap">
+      <div class="privacy on-dark reveal">
+        <span class="glow glow-a" aria-hidden="true"></span>
+        <div class="privacy-intro">
+          <p class="eyebrow">Privacy and consent</p>
+          <h2>Handled with <span class="o">care</span></h2>
+          <p>Our full privacy and consent policies are being finalized and will be published here. Until then, this is our approach.</p>
+        </div>
+        <div class="privacy-cols">
+          <div class="glass">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg> Our approach</h3>
+            <ul>
+              <li>Ask only for what’s needed</li>
+              <li>Be clear about what is shared, and with whom</li>
+              <li>Involve a parent or guardian for students under 18 where required</li>
+            </ul>
+          </div>
+          <div class="glass">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg> When we may need to speak up</h3>
+            <ul>
+              <li>Someone may be in serious danger</li>
+              <li>There are signs of abuse or neglect</li>
+              <li>The law requires it</li>
+            </ul>
+            <p class="note">Where it’s safe, we tell the student first.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section light" id="faq">
+    <div class="wrap narrow">
+      <div class="section-head center reveal">
+        <p class="eyebrow">FAQs</p>
+        <h2>Questions, <span class="o">answered</span></h2>
+      </div>
+      <div class="faqs">
+        <div class="faq reveal"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a1">What is MediReach?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="a1"><div><p>A mental health assessment and referral station for students aged 14 and above. We offer initial assessments, mental health resources, student support and professional referrals.</p></div></div></div>
+        <div class="faq reveal"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a2">Is the assessment a diagnosis?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="a2"><div><p>No. It’s an initial screening that helps decide what kind of support might help. Only a qualified mental health professional can diagnose a condition.</p></div></div></div>
+        <div class="faq reveal"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a3">Who can use MediReach?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="a3"><div><p>Students aged 14 and above. If you’re younger and need support, please talk to a parent, guardian, teacher or another adult you trust.</p></div></div></div>
+        <div class="faq reveal"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a4">How do school subscriptions work?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="a4"><div><p>Schools subscribe to MediReach on behalf of their students. Terms are discussed directly with each institution. <a href="#schools">See the details for schools</a> or <a href="#contact" data-topic-set="school">contact us</a>.</p></div></div></div>
+        <div class="faq reveal"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a5">How do students get free access?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="a5"><div><p>Eligible students at a subscribing school can use MediReach at no cost to them. Eligibility is agreed with the school.</p></div></div></div>
+        <div class="faq reveal"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a6">What are professional referrals?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="a6"><div><p>When more support would help, we guide you toward a qualified mental health professional. Referrals depend on your needs and on local availability. <a href="#referrals">Read how referrals work</a>.</p></div></div></div>
+        <div class="faq reveal"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a7">Do my parents or guardians need to know?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="a7"><div><p>If you’re under 18, a parent or guardian is normally involved in an assessment or referral. We can help you plan how to bring it up. If home doesn’t feel safe, tell us or your school counselor.</p></div></div></div>
+        <div class="faq reveal"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a8">Is my information private?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="a8"><div><p>Privacy and consent are central to how we work. Our full policies are being finalized and will be published on this site. <a href="#privacy">Read our approach</a>.</p></div></div></div>
+        <div class="faq reveal"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a9">What if I need help right now?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="a9"><div><p>Don’t wait for a reply from us. Call <a href="tel:911">911</a> or the NCMH Crisis Hotline at <a href="tel:1553">1553</a> (landline), <a href="tel:+639178998727">0917 899 8727</a> or <a href="tel:+639190571553">0919 057 1553</a>, and tell an adult near you.</p></div></div></div>
+        <div class="faq reveal"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="a10">How do I contact MediReach?<svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="a10"><div><p>Email <a href="mailto:Medireachcomp@gmail.com">Medireachcomp@gmail.com</a> or use the <a href="#contact">contact form</a>. All inquiries go to this one address.</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section burgundy contact" id="contact">
+    <div class="ambient ambient-right" aria-hidden="true"></div>
+    <div class="wrap contact-grid">
+      <div class="contact-copy">
+        <div class="reveal">
+          <p class="eyebrow">Contact us</p>
+          <h2>Reaching out is a <span class="o">strong</span> thing to do</h2>
+          <p>Send us a message and we’ll reply by email. You don’t need to explain everything here.</p>
+          <ul class="contact-list">
+            <li><span class="gem gem-sm"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><div><small>Email</small><a href="mailto:Medireachcomp@gmail.com">Medireachcomp@gmail.com</a></div><button class="copy-btn" type="button" data-copy="Medireachcomp@gmail.com" aria-label="Copy email address"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button></li>
+            <li><span class="gem gem-sm"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg></span><div><small>Location</small><span>WMSU, Zamboanga City, Philippines</span></div></li>
+          </ul>
+          <div class="help-box glass">
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-phone"/></svg>
+            <p><strong>This form isn’t monitored for emergencies.</strong><br>For urgent help call <a href="tel:911">911</a> or <a href="tel:1553">1553</a>.</p>
+          </div>
+        </div>
+        <div class="scene scene-cta" data-scene="rings" role="img" aria-label="Illustration: glowing red and white rings around a bright core">
+          <canvas aria-hidden="true"></canvas>
+          <img class="fallback" src="assets/fallback-rings.svg" alt="" width="400" height="400">
+        </div>
+      </div>
+
+      <div class="form-card reveal">
+        <form id="contact-form" novalidate>
+          <h3 class="form-title">Send us a message</h3>
+          <div class="field">
+            <label for="c-topic">I am a…</label>
+            <select id="c-topic" name="topic">
+              <option value="student">Student</option>
+              <option value="school">School or university representative</option>
+              <option value="healthcare">Hospital, clinic or health professional</option>
+              <option value="partner">Partner or investor</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+          <p class="hint-box" id="topic-note" hidden></p>
+          <div class="row">
+            <div class="field">
+              <label for="c-name">Name</label>
+              <input id="c-name" name="name" autocomplete="name" required>
+              <p class="error" id="c-name-error"></p>
+            </div>
+            <div class="field">
+              <label for="c-contact">Your email or mobile number</label>
+              <input id="c-contact" name="contact" autocomplete="email" required>
+              <p class="error" id="c-contact-error"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" name="message" rows="5" required aria-describedby="c-message-help"></textarea>
+            <p class="help" id="c-message-help">Please don’t include student information or private health details.</p>
+            <p class="error" id="c-message-error"></p>
+          </div>
+          <div class="field check">
+            <input id="c-consent" name="consent" type="checkbox" required>
+            <label for="c-consent">I agree that MediReach may contact me about this message.</label>
+            <p class="error" id="c-consent-error"></p>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit"><span class="btn-label">Send message</span><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button>
+          <div class="form-status" role="status" tabindex="-1" hidden></div>
+          <noscript><p class="form-status is-warn">This form needs JavaScript. Please email Medireachcomp@gmail.com directly.</p></noscript>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo" href="#top"><img src="assets/logo-full.svg" alt="MediReach, back to top" width="160" height="152"></a>
+      <p>Mental Health Assessment &amp; Referral Station for students aged 14 and above.</p>
+    </div>
+    <nav aria-label="Footer">
+      <h2>Explore</h2>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#schools">For schools</a></li>
+        <li><a href="#partners">Partners</a></li>
+        <li><a href="#faq">FAQs</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:Medireachcomp@gmail.com">Medireachcomp@gmail.com</a></li>
+        <li>WMSU, Zamboanga City, Philippines</li>
+      </ul>
+      <h2 class="h-gap">Urgent help</h2>
+      <ul>
+        <li>Emergency: <a href="tel:911">911</a></li>
+        <li>NCMH: <a href="tel:1553">1553</a> · <a href="tel:+639178998727">0917 899 8727</a> · <a href="tel:+639190571553">0919 057 1553</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-note">
+    <p>MediReach provides initial assessments and referrals. It does not provide medical diagnoses, treatment or emergency care.</p>
+    <p>© <span id="year">2026</span> MediReach</p>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/scenes.js" defer></script>
+</body>
+</html>
